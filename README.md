@@ -14,6 +14,7 @@
 |----------|-------------|
 | **Logo** | Official logos in various formats and variants |
 | **Collectibles** | Exclusive collectible images and assets |
+| **Identity** | The mark, wordmark, lockups, icons, social pictures and design tokens, with a usage guide: [identity/](identity/README.md) |
 
 ### Logo Variants
 
