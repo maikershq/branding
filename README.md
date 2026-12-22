@@ -13,7 +13,7 @@
 | Category | Description |
 |----------|-------------|
 | **Logo** | Official logos in various formats and variants |
-| **Collectibles** | Exclusive collectible images and assets |
+| **Collectibles** | Exclusive collectible images and assets, including [Maikers Breaker soulbound NFT art](collectibles/maikers-breaker/README.md) (`m.BREAKERS`, BOLD SVG v2 + PNG) |
 | **Identity** | The mark, wordmark, lockups, icons, social pictures and design tokens, with a usage guide: [identity/](identity/README.md) |
 
 ### Logo Variants

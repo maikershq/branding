@@ -1,0 +1,105 @@
+{
+  "name": "Maikers Breaker Soulbound NFT",
+  "edition": "BOLD SVG v2",
+  "provenance": "made with AI, human-driven",
+  "discord_role": {
+    "id": "1584815138995966056",
+    "name": "m.BREAKERS",
+    "emoji": "⚒️",
+    "primary_color": "#8799AE",
+    "secondary_color": "#F1F7FF"
+  },
+  "assets": {
+    "character-4x5": {
+      "kind": "character",
+      "aspect": "4x5",
+      "width": 1712,
+      "height": 2144,
+      "svg": "svg/maikers-breaker-character-4x5.svg",
+      "png": "png/maikers-breaker-character-4x5.png",
+      "svg_sha256": "50fcd8fe766cfecd068bf11c3337f3d96e125d0cd8475279861fa3957e61c43b",
+      "png_sha256": "2f965fb3bfbb1e1cd8e7a205a91f9881b21b5f8c44866cc6d6f00c59e0e6cd57",
+      "inks": [
+        "#0A0A0C",
+        "#2B3B4E",
+        "#526478",
+        "#8799AE",
+        "#A07022",
+        "#C68B63",
+        "#C84B14",
+        "#E8B84A",
+        "#F07828",
+        "#F1F7FF",
+        "#F4D3B5",
+        "#F4EDE0"
+      ]
+    },
+    "character-1x1": {
+      "kind": "character",
+      "aspect": "1x1",
+      "width": 1000,
+      "height": 1000,
+      "svg": "svg/maikers-breaker-character-1x1.svg",
+      "png": "png/maikers-breaker-character-1x1.png",
+      "svg_sha256": "20641cf34e0f2d112c1a61ed4d8ee39539609801acebe11ef679f3ceed74d617",
+      "png_sha256": "61b036fadc1cc7dfca20e7c5af2b6626eef9d2e63d57c91a4123b7a604a5eb52",
+      "inks": [
+        "#0A0A0C",
+        "#2B3B4E",
+        "#526478",
+        "#8799AE",
+        "#A07022",
+        "#C68B63",
+        "#E8B84A",
+        "#F07828",
+        "#F1F7FF",
+        "#F4D3B5",
+        "#F4EDE0"
+      ]
+    },
+    "emblem-4x5": {
+      "kind": "emblem",
+      "aspect": "4x5",
+      "width": 1712,
+      "height": 2144,
+      "svg": "svg/maikers-breaker-emblem-4x5.svg",
+      "png": "png/maikers-breaker-emblem-4x5.png",
+      "svg_sha256": "5a3efff6c6e825a1b72ab989f9e8e1a49811a570b43e0dc45d33354977661baf",
+      "png_sha256": "f931cdd9b3f8cdbc198675e1be9b5f2eea643ebb3af90c8bf8ab9f33da0a86c6",
+      "inks": [
+        "#0A0A0C",
+        "#2B3B4E",
+        "#526478",
+        "#8799AE",
+        "#A07022",
+        "#C84B14",
+        "#E8B84A",
+        "#F07828",
+        "#F1F7FF",
+        "#F4EDE0"
+      ]
+    },
+    "emblem-1x1": {
+      "kind": "emblem",
+      "aspect": "1x1",
+      "width": 1000,
+      "height": 1000,
+      "svg": "svg/maikers-breaker-emblem-1x1.svg",
+      "png": "png/maikers-breaker-emblem-1x1.png",
+      "svg_sha256": "2bb48be08056150d5053510316948318f92148aae78dbec1c0b04734724c1230",
+      "png_sha256": "e9aece6b1ab50c5b9dfdd12a42fd98d850ea5b0e33f0a0c2222658c3a8ffc220",
+      "inks": [
+        "#0A0A0C",
+        "#2B3B4E",
+        "#526478",
+        "#8799AE",
+        "#A07022",
+        "#C84B14",
+        "#E8B84A",
+        "#F07828",
+        "#F1F7FF",
+        "#F4EDE0"
+      ]
+    }
+  }
+}
