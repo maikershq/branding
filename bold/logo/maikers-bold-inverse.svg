@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="mb-inverse-title mb-inverse-desc">
+  <title id="mb-inverse-title">Maikers BOLD v2 · Paper mark</title>
+  <desc id="mb-inverse-desc">Two paper-white shapes form a split disc on a transparent ground.</desc>
+  <g fill="#F5F2E7">
+    <path d="M18.16 122 94 58 126 114 198 66 237.84 134A110 110 0 0 0 128 18 110 110 0 0 0 18.16 122Z"/>
+    <path d="M26.33 170 80 108 112 164 184 116 231.94 164A110 110 0 0 1 26.33 170Z"/>
+  </g>
+</svg>

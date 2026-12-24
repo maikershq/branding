@@ -1,0 +1,57 @@
+{
+  "name": "Maikers Breaker",
+  "symbol": "MBREAK",
+  "description": "Soulbound Maikers BOLD NFT awarded to verified holders of the m.BREAKERS Discord role (ID 1584815138995966056) for high-signal QA, bug reports, and stress-testing across Maikers products. Non-transferable. Artwork: made with AI, human-driven.",
+  "image": "png/maikers-breaker-character-1x1.png",
+  "external_url": "https://maikers.com",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "BOLD SVG v2"
+    },
+    {
+      "trait_type": "Transferability",
+      "value": "Soulbound (Non-Transferable)"
+    },
+    {
+      "trait_type": "Discord Role",
+      "value": "m.BREAKERS"
+    },
+    {
+      "trait_type": "Discord Role ID",
+      "value": "1584815138995966056"
+    },
+    {
+      "trait_type": "Artwork Type",
+      "value": "Character"
+    },
+    {
+      "trait_type": "Role Primary Color",
+      "value": "#8799AE"
+    },
+    {
+      "trait_type": "Role Secondary Color",
+      "value": "#F1F7FF"
+    },
+    {
+      "trait_type": "Provenance",
+      "value": "made with AI, human-driven"
+    }
+  ],
+  "properties": {
+    "category": "image",
+    "soulbound": true,
+    "discord_role_id": "1584815138995966056",
+    "discord_role_name": "m.BREAKERS",
+    "files": [
+      {
+        "uri": "png/maikers-breaker-character-1x1.png",
+        "type": "image/png"
+      },
+      {
+        "uri": "svg/maikers-breaker-character-4x5.svg",
+        "type": "image/svg+xml"
+      }
+    ]
+  }
+}

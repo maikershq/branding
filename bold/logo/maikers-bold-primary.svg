@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="mb-primary-title mb-primary-desc">
+  <title id="mb-primary-title">Maikers BOLD v2 · Collection logo</title>
+  <desc id="mb-primary-desc">A forward-leaning M cuts through a lime disc on an ink square.</desc>
+  <path fill="#101114" d="M0 0H256V256H0Z"/>
+  <g fill="#D6F23C">
+    <path d="M18.16 122 94 58 126 114 198 66 237.84 134A110 110 0 0 0 128 18 110 110 0 0 0 18.16 122Z"/>
+    <path d="M26.33 170 80 108 112 164 184 116 231.94 164A110 110 0 0 1 26.33 170Z"/>
+  </g>
+</svg>

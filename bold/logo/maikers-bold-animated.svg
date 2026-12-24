@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="mb-animated-title mb-animated-desc">
+  <title id="mb-animated-title">Maikers BOLD v2 · Opening mark</title>
+  <desc id="mb-animated-desc">The two halves of the lime disc move apart once to reveal the M.</desc>
+  <style>
+    .bold-lid, .bold-world { animation: bold-open 1s cubic-bezier(.22,.85,.23,1) both }
+    .bold-world { animation-name: bold-settle }
+    @keyframes bold-open { from { transform: translate(-5px, 17px) } to { transform: translate(0,0) } }
+    @keyframes bold-settle { from { transform: translate(5px,-17px) } to { transform: translate(0,0) } }
+    @media (prefers-reduced-motion: reduce) { .bold-lid, .bold-world { animation: none } }
+  </style>
+  <path fill="#101114" d="M0 0H256V256H0Z"/>
+  <g fill="#D6F23C">
+    <path class="bold-lid" d="M18.16 122 94 58 126 114 198 66 237.84 134A110 110 0 0 0 128 18 110 110 0 0 0 18.16 122Z"/>
+    <path class="bold-world" d="M26.33 170 80 108 112 164 184 116 231.94 164A110 110 0 0 1 26.33 170Z"/>
+  </g>
+</svg>

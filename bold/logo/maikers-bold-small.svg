@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img" aria-labelledby="mb-small-title mb-small-desc">
+  <title id="mb-small-title">Maikers BOLD v2 · Tab icon</title>
+  <desc id="mb-small-desc">The split lime disc with enlarged openings for small sizes.</desc>
+  <path fill="#101114" d="M0 0H16V16H0Z"/>
+  <path fill="#D6F23C" d="M1 7.5 6 3.5 8 7 12.5 4 15 8.5A7 7 0 0 0 8 1 7 7 0 0 0 1 7.5Z"/>
+  <path fill="#D6F23C" d="M1.5 11 5 7 7 10.5 11.5 7.5 14.5 10.5A7 7 0 0 1 1.5 11Z"/>
+</svg>
