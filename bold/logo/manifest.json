@@ -1,0 +1,45 @@
+{
+  "brand": "Maikers BOLD v2",
+  "palette": {
+    "ink": "#101114",
+    "lime": "#D6F23C",
+    "paper": "#F5F2E7"
+  },
+  "assets": [
+    {
+      "role": "primary",
+      "file": "maikers-bold-primary.svg",
+      "title": "Collection logo"
+    },
+    {
+      "role": "mono",
+      "file": "maikers-bold-mono.svg",
+      "title": "Single-color mark"
+    },
+    {
+      "role": "inverse",
+      "file": "maikers-bold-inverse.svg",
+      "title": "Paper mark"
+    },
+    {
+      "role": "mark",
+      "file": "maikers-bold-mark.svg",
+      "title": "Lime mark"
+    },
+    {
+      "role": "small",
+      "file": "maikers-bold-small.svg",
+      "title": "Tab icon"
+    },
+    {
+      "role": "animated",
+      "file": "maikers-bold-animated.svg",
+      "title": "Opening mark"
+    },
+    {
+      "role": "lockup",
+      "file": "maikers-bold-lockup.svg",
+      "title": "Horizontal signature"
+    }
+  ]
+}

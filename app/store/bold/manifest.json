@@ -1,0 +1,38 @@
+{
+  "name": "Maikers BOLD app promotion set",
+  "created": "2026-12-18",
+  "source": "Maikers BOLD collection Leader artwork",
+  "sourceTokens": [163, 428, 706, 779, 911, 1642, 1670, 1721],
+  "assets": [
+    {
+      "path": "banner-1200x600.png",
+      "width": 1200,
+      "height": 600,
+      "purpose": "dApp Store banner alternative"
+    },
+    {
+      "path": "feature-1200x1200.png",
+      "width": 1200,
+      "height": 1200,
+      "purpose": "feature graphic alternative"
+    },
+    {
+      "path": "social/square-1080x1080.png",
+      "width": 1080,
+      "height": 1080,
+      "purpose": "square social post"
+    },
+    {
+      "path": "social/landscape-1920x1080.png",
+      "width": 1920,
+      "height": 1080,
+      "purpose": "landscape social post"
+    },
+    {
+      "path": "social/portrait-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "purpose": "story social post"
+    }
+  ]
+}
